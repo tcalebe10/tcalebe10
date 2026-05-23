@@ -1,16 +1,57 @@
-## Hi there 👋
+# Thiago Calebe
 
-<!--
-**tcalebe10/tcalebe10** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Desenvolvedor focado em desenvolvimento web e software.
 
-Here are some ideas to get you started:
+🎓 Técnico em Desenvolvimento de Sistemas pelo COLTEC UFMG  
+💻 Graduando em Ciência da Computação na UFMG
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Tenho interesse principalmente em desenvolvimento web, sistemas, banco de dados e construção de aplicações completas.
+
+---
+
+## Tecnologias
+
+- React
+- Next.js
+- TypeScript
+- JavaScript
+- Tailwind CSS
+- Supabase
+- SQL / MySQL
+- PHP
+- C / Java / C#
+
+---
+
+## Experiência
+
+### Monitor de Banco de Dados — COLTEC UFMG
+Auxílio a alunos em conteúdos relacionados a SQL, modelagem de banco de dados e desenvolvimento web.
+
+### Iniciação Científica — Faculdade de Medicina UFMG
+Atuação no desenvolvimento da plataforma Lireo utilizando React, TypeScript e HTML.
+
+### E-commerce — HDPE & Mininco
+Customização e otimização de lojas Shopify utilizando HTML, CSS e JavaScript.
+
+---
+
+## Projeto em destaque
+
+### 💈 Barber
+Sistema de agendamento para barbearia desenvolvido com Next.js, TypeScript e Supabase.
+
+🔗 Projeto online:  
+https://barber-thiago.vercel.app/
+
+🔗 Repositório:  
+https://github.com/tcalebe10/Barber
+
+---
+
+## Contato
+
+📧 tcalebe10@gmail.com
+
+🔗 LinkedIn  
+https://www.linkedin.com/in/thiago-calebe-ramos-dos-santos-195114351/
