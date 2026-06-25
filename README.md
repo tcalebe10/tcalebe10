@@ -30,9 +30,12 @@ Auxílio a alunos em conteúdos relacionados a SQL, modelagem de banco de dados 
 
 ### Iniciação Científica — Faculdade de Medicina UFMG
 Atuação no desenvolvimento da plataforma Lireo utilizando React, TypeScript e HTML.
+https://inct-neurotecnologia.github.io/lireo/
 
 ### E-commerce — HDPE & Mininco
 Customização e otimização de lojas Shopify utilizando HTML, CSS e JavaScript.
+https://mininco.com.br/
+https://www.hdpe.com.br/
 
 ---
 
