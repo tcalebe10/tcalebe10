@@ -41,14 +41,14 @@ https://www.hdpe.com.br/
 
 ## Projeto em destaque
 
-### 💈 Barber
-Sistema de agendamento para barbearia desenvolvido com Next.js, TypeScript e Supabase.
+### ROOT DEFENSE NO TERMINAL
+
 
 🔗 Projeto online:  
-https://barber-thiago.vercel.app/
+https://www.youtube.com/watch?v=y5QAVaiNNEQ&t=7s
 
 🔗 Repositório:  
-https://github.com/tcalebe10/Barber
+https://github.com/root-defenders-team/root-defenders
 
 ---
 
